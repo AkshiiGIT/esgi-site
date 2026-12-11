@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projet Linux ESGI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Projet Linux ESGI</h1>
+    <p>Site statique déployé automatiquement par <code>deploy.sh</code></p>
+  </header>
+
+  <main>
+    <section>
+      <h2>L'équipe</h2>
+      <ul>
+        <li>Membre 1</li>
+        <li>Membre 2</li>
+        <li>Membre 3</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Le pipeline</h2>
+      <ol>
+        <li>Push sur GitHub (branche <code>main</code>)</li>
+        <li><code>sudo ./deploy.sh</code> sur le VPS Debian</li>
+        <li>Clone / mise à jour du dépôt, copie des fichiers HTML/CSS</li>
+        <li>Nginx sert <code>/var/www/esgi</code> sur le port 8080</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>Version 1</footer>
+</body>
+</html>
